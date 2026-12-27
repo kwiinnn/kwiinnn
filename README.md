@@ -1,15 +1,48 @@
-# Hallo, Guten Tag!
-## Mein Name ist Charles Solomon. <br> My name is Charles Solomon. <br><br>A sophomore BS Computer Science student from the University of the Philippines - Mindanao
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hallo, Guten Tag! I'm Charles Solomon. BS Computer Science, UP Mindanao.">
+</p>
 
-## Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Charles.10solomon/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/charles-solomon-34aa1b2a1/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solomon23charles@gmail.com) 
-[![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/kwiinnn)
+<p align="center">
+  <a href="https://linkedin.com/in/charles-solomon-34aa1b2a1/"><img src="https://img.shields.io/badge/LinkedIn-5A0F16?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://dev.to/kwiinnn"><img src="https://img.shields.io/badge/dev.to-5A0F16?style=for-the-badge" alt="dev.to"></a>
+  <a href="https://facebook.com/Charles.10solomon/"><img src="https://img.shields.io/badge/Facebook-5A0F16?style=for-the-badge" alt="Facebook"></a>
+  <a href="mailto:solomon23charles@gmail.com"><img src="https://img.shields.io/badge/Email-5A0F16?style=for-the-badge" alt="Email"></a>
+</p>
 
+I'm a sophomore in Davao City, Philippines. I build study tools, web apps, and a speedcubing timer.
 
-## Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-## GitHub Stats:
-![](https://streak-stats.demolab.com/?user=kwiinnn&theme=maroongold&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=kwiinnn&theme=maroongold&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Things I've made
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Atomic Timer</h3>
+      <p>A speedcubing timer for the web and phones, with WCA scrambles, sessions, and rolling averages.</p>
+      <p><a href="https://kwiinnn.github.io/AtomicTimer/">Open it</a> · <a href="https://github.com/kwiinnn/AtomicTimer">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>MATH 27 Reviewer</h3>
+      <p>Calculus II lessons, formulas, and quizzes that explain each answer.</p>
+      <p><a href="https://math27-reviewer.vercel.app">Open it</a> · <a href="https://github.com/kwiinnn/math27-reviewer">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>UP Mindanao Astro</h3>
+      <p>Companion site for the club's General Assembly. Members scan a QR code and follow the talk on their phones.</p>
+      <p><a href="https://upmin-astro.vercel.app">Open it</a> · <a href="https://github.com/kwiinnn/upmin-astro">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>git started</h3>
+      <p>Practice repo for a bit/wise workshop, where everyone works on one small website through pull requests.</p>
+      <p><a href="https://kwiinnn.github.io/git-started/">Open it</a> · <a href="https://github.com/kwiinnn/git-started">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## On GitHub
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=kwiinnn&hide_border=true&disable_animations=true&border_radius=8&background=5A0F16&stroke=8A3A40&ring=F5B82E&fire=F5B82E&currStreakNum=F8EBD0&sideNums=F8EBD0&currStreakLabel=F5B82E&sideLabels=F8EBD0&dates=E3C3A8" alt="GitHub contribution streak">
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kwiinnn&layout=compact&hide_border=true&disable_animations=true&border_radius=8&bg_color=5A0F16&title_color=F5B82E&text_color=F8EBD0" alt="Most used languages">
+</p>
