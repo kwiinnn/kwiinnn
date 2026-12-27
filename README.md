@@ -31,7 +31,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/cert-clf-c02.webp" width="415" alt="AWS Certified Cloud Practitioner (CLF-C02). Foundational certification covering cloud concepts, security, AWS services, and pricing."></a>
+  <a href="https://www.credly.com/badges/a41362db-5019-4cc2-a9a0-42881153c2ad"><img src="assets/cert-clf-c02.webp" width="415" alt="AWS Certified Cloud Practitioner (CLF-C02). Foundational certification covering cloud concepts, security, AWS services, and pricing."></a>
 </p>
 
 <h3 align="center">
