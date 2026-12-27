@@ -38,7 +38,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/cert-clf-c02.webp" width="415" alt="AWS Certified Cloud Practitioner. Passed exam CLF-C02, covering cloud concepts, security, services, and pricing."></a>
+  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/cert-clf-c02.webp" width="415" alt="AWS Certified Cloud Practitioner. Passed CLF-C02 exam."></a>
 </p>
 
 <h3 align="center">
@@ -49,6 +49,6 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/kwiinnn"><img src="assets/activity.svg" width="415" alt="My GitHub contributions, week by week over the last year, with my current and longest streaks"></a>
-  <a href="https://github.com/kwiinnn?tab=repositories"><img src="assets/languages.svg" width="415" alt="The languages I use most across my public repositories"></a>
+  <img src="https://streak-stats.demolab.com/?user=kwiinnn&theme=maroongold&disable_animations=true&hide_border=false" width="419" alt="Total contributions, current streak, and longest streak on GitHub">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=kwiinnn&theme=maroongold&disable_animations=true&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="300" alt="Most used languages">
 </p>
