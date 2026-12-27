@@ -1,48 +1,43 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hallo, Guten Tag! I'm Charles Solomon. BS Computer Science, UP Mindanao.">
+  <img src="assets/banner.webp" width="100%" alt="Hallo, Guten Tag! I'm Charles Solomon. I design and build study tools, web apps, and a speedcubing timer. BS Computer Science, UP Mindanao. Beside the text is a photo of Karina from aespa.">
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/charles-solomon-34aa1b2a1/"><img src="https://img.shields.io/badge/LinkedIn-5A0F16?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://dev.to/kwiinnn"><img src="https://img.shields.io/badge/dev.to-5A0F16?style=for-the-badge" alt="dev.to"></a>
-  <a href="https://facebook.com/Charles.10solomon/"><img src="https://img.shields.io/badge/Facebook-5A0F16?style=for-the-badge" alt="Facebook"></a>
-  <a href="mailto:solomon23charles@gmail.com"><img src="https://img.shields.io/badge/Email-5A0F16?style=for-the-badge" alt="Email"></a>
+  <a href="https://linkedin.com/in/charles-solomon-34aa1b2a1/"><img src="assets/link-linkedin.svg" width="170" alt="LinkedIn"></a>
+  <a href="https://dev.to/kwiinnn"><img src="assets/link-devto.svg" width="170" alt="dev.to"></a>
+  <a href="https://facebook.com/Charles.10solomon/"><img src="assets/link-facebook.svg" width="170" alt="Facebook"></a>
+  <a href="mailto:solomon23charles@gmail.com"><img src="assets/link-email.svg" width="170" alt="Email"></a>
 </p>
 
-I'm a sophomore in Davao City, Philippines. I build study tools, web apps, and a speedcubing timer.
-
-## Things I've made
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Atomic Timer</h3>
-      <p>A speedcubing timer for the web and phones, with WCA scrambles, sessions, and rolling averages.</p>
-      <p><a href="https://kwiinnn.github.io/AtomicTimer/">Open it</a> · <a href="https://github.com/kwiinnn/AtomicTimer">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MATH 27 Reviewer</h3>
-      <p>Calculus II lessons, formulas, and quizzes that explain each answer.</p>
-      <p><a href="https://math27-reviewer.vercel.app">Open it</a> · <a href="https://github.com/kwiinnn/math27-reviewer">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>UP Mindanao Astro</h3>
-      <p>Companion site for the club's General Assembly. Members scan a QR code and follow the talk on their phones.</p>
-      <p><a href="https://upmin-astro.vercel.app">Open it</a> · <a href="https://github.com/kwiinnn/upmin-astro">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>git started</h3>
-      <p>Practice repo for a bit/wise workshop, where everyone works on one small website through pull requests.</p>
-      <p><a href="https://kwiinnn.github.io/git-started/">Open it</a> · <a href="https://github.com/kwiinnn/git-started">Code</a></p>
-    </td>
-  </tr>
-</table>
-
-## On GitHub
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-made-dark.svg">
+    <img src="assets/heading-made-light.svg" alt="Things I've made">
+  </picture>
+</h3>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=kwiinnn&hide_border=true&disable_animations=true&border_radius=8&background=5A0F16&stroke=8A3A40&ring=F5B82E&fire=F5B82E&currStreakNum=F8EBD0&sideNums=F8EBD0&currStreakLabel=F5B82E&sideLabels=F8EBD0&dates=E3C3A8" alt="GitHub contribution streak">
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kwiinnn&layout=compact&hide_border=true&disable_animations=true&border_radius=8&bg_color=5A0F16&title_color=F5B82E&text_color=F8EBD0" alt="Most used languages">
+  <a href="https://kwiinnn.github.io/AtomicTimer/"><img src="assets/project-timer.webp" width="415" alt="Atomic Timer. Speedcubing timer for the web and phones, with WCA scrambles for every official puzzle."></a>
+  <a href="https://math27-reviewer.vercel.app"><img src="assets/project-math.webp" width="415" alt="MATH 27 Reviewer. 31 units of Calculus II, with worked examples, formulas, and quizzes that explain each answer."></a>
+  <a href="https://upmin-astro.vercel.app"><img src="assets/project-astro.webp" width="415" alt="UP Mindanao Astro. A scrolling tour of space science that members follow on their phones during the club assembly."></a>
+  <a href="https://kwiinnn.github.io/git-started/"><img src="assets/project-git.webp" width="415" alt="git started. A small site that workshop members build together through real pull requests."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kwiinnn/AtomicTimer"><img src="assets/code-timer.svg" width="170" alt="Atomic Timer code"></a>
+  <a href="https://github.com/kwiinnn/math27-reviewer"><img src="assets/code-math.svg" width="170" alt="MATH 27 Reviewer code"></a>
+  <a href="https://github.com/kwiinnn/upmin-astro"><img src="assets/code-astro.svg" width="170" alt="UP Mindanao Astro code"></a>
+  <a href="https://github.com/kwiinnn/git-started"><img src="assets/code-git.svg" width="170" alt="git started code"></a>
+</p>
+
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-github-dark.svg">
+    <img src="assets/heading-github-light.svg" alt="What I've been up to">
+  </picture>
+</h3>
+
+<p align="center">
+  <a href="https://github.com/kwiinnn"><img src="assets/activity.svg" width="415" alt="My GitHub contributions, week by week over the last year, with my current and longest streaks"></a>
+  <a href="https://github.com/kwiinnn?tab=repositories"><img src="assets/languages.svg" width="415" alt="The languages I use most across my public repositories"></a>
 </p>
