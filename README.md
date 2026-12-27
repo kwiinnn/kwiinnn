@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://kwiinnn.github.io/AtomicTimer/"><img src="assets/project-timer.webp" width="415" alt="Atomic Timer. Speedcubing timer for the web and phones, with WCA scrambles for every official puzzle."></a>
-  <a href="https://math27-reviewer.vercel.app"><img src="assets/project-math.webp" width="415" alt="MATH 27 Reviewer. 31 units of Calculus II, with worked examples, formulas, and quizzes that explain each answer."></a>
+  <picture><img src="assets/project-jda.webp" width="415" alt="Juan Dream Academy. School information system for a preschool, covering enrollment, report cards, and fees."></picture>
   <a href="https://upmin-astro.vercel.app"><img src="assets/project-astro.webp" width="415" alt="UP Mindanao Astro. A scrolling tour of space science that members follow on their phones during the club assembly."></a>
   <a href="https://kwiinnn.github.io/git-started/"><img src="assets/project-git.webp" width="415" alt="git started. A small site that workshop members build together through real pull requests."></a>
 </p>
