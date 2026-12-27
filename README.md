@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Hallo, Guten Tag! I'm Charles Solomon. I design and build study tools, web apps, and a speedcubing timer. BS Computer Science, UP Mindanao. Beside the text is a photo of Karina from aespa.">
+  <img src="assets/banner.webp" width="100%" alt="Hallo, Guten Tag! I'm Charles Solomon. BS Computer Science, UP Mindanao. Beside the text is a photo of Karina from aespa.">
 </p>
 
 <p align="center">
@@ -21,13 +21,6 @@
   <a href="https://math27-reviewer.vercel.app"><img src="assets/project-math.webp" width="415" alt="MATH 27 Reviewer. 31 units of Calculus II, with worked examples, formulas, and quizzes that explain each answer."></a>
   <a href="https://upmin-astro.vercel.app"><img src="assets/project-astro.webp" width="415" alt="UP Mindanao Astro. A scrolling tour of space science that members follow on their phones during the club assembly."></a>
   <a href="https://kwiinnn.github.io/git-started/"><img src="assets/project-git.webp" width="415" alt="git started. A small site that workshop members build together through real pull requests."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kwiinnn/AtomicTimer"><img src="assets/code-timer.svg" width="170" alt="Atomic Timer code"></a>
-  <a href="https://github.com/kwiinnn/math27-reviewer"><img src="assets/code-math.svg" width="170" alt="MATH 27 Reviewer code"></a>
-  <a href="https://github.com/kwiinnn/upmin-astro"><img src="assets/code-astro.svg" width="170" alt="UP Mindanao Astro code"></a>
-  <a href="https://github.com/kwiinnn/git-started"><img src="assets/code-git.svg" width="170" alt="git started code"></a>
 </p>
 
 <h3 align="center">
