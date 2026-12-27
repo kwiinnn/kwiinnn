@@ -32,6 +32,17 @@
 
 <h3 align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-certs-dark.svg">
+    <img src="assets/heading-certs-light.svg" alt="Certifications">
+  </picture>
+</h3>
+
+<p align="center">
+  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/cert-clf-c02.svg" width="415" alt="AWS Certified Cloud Practitioner (CLF-C02). AWS's foundational certification in cloud concepts, security, services, and pricing."></a>
+</p>
+
+<h3 align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/heading-github-dark.svg">
     <img src="assets/heading-github-light.svg" alt="What I've been up to">
   </picture>
